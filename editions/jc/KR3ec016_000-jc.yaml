@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3ec016/jc/v1/juan/0
+seq: 0
+front:
+  text: 序往嘗向學以未博醫為欠事一日思取古人既目醫道類為小道又謂人不可以不知醫噫嘻醫不可以不知醫也亦不必於盡知也非盡知不可也顧吾所事者大其餘所謂醫者精神有分數日月不長居也君子於醫苟知其概以知之者付之專之者斯固不害為知也此吾有取於藥性賦也雖然吾為專於大者言也苟有奇世之人小大而無不知者奚必盡守乎吾言或曰斯人也吾見亦罕矣此吾有取於藥性賦也元山道人識
+  hash: sha256:b494e12bcaf193be2f5e613a61934edcfe587abce5583cbbe09156406244709c
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ec016_jc_000-d2.h1s1}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 珍珠囊補遺藥性賦
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ec016.xml
+hash: sha256:003e296996129afd6b0f4bdde56ffab05db1e3e24dee88150a6d90483dc67b8e

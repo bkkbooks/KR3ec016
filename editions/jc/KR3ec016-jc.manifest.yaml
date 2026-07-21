@@ -17,13 +17,13 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3ec016_000-jc.yaml, hash: 'sha256:003e296996129afd6b0f4bdde56ffab05db1e3e24dee88150a6d90483dc67b8e'}
+  - {seq: 0, filename: KR3ec016_000-jc.yaml, hash: 'sha256:a789fa5ba5a28384a82387d680676ac879aacc243df9053d7341d2eb71b59beb'}
   - {seq: 1, filename: KR3ec016_001-jc.yaml, hash: 'sha256:c6ceeed61b2ff4d67915a1930b80695dfdf821391e8598b31f3da1a849053e64'}
   - {seq: 2, filename: KR3ec016_002-jc.yaml, hash: 'sha256:a36f82aea00e446a63fa43239c94993f6db3df0db5718df26109031b865325bd'}
   - {seq: 3, filename: KR3ec016_003-jc.yaml, hash: 'sha256:1392742931a0d5b3129f9a7cbf5d7c2fb82bdb26fe7d51d4b029f29490989783'}
   - {seq: 4, filename: KR3ec016_004-jc.yaml, hash: 'sha256:7c948dfcba3ffd005ea8a810b50aa870c7bd078d6053c5eee2aceb10f279fe4b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ec016_000-jc.markers.yaml, hash: 'sha256:2814c1172dc84517241ee9ced76f27a8ac19e6c0ab6053dc48a65ec74cc47533'}
+  - {seq: 0, role: markers, filename: assets/KR3ec016_000-jc.markers.yaml, hash: 'sha256:186bde2af1eaebc2154a206a5e02bba21273168b4ed453a62839f89c94eebb49'}
   - {seq: 1, role: markers, filename: assets/KR3ec016_001-jc.markers.yaml, hash: 'sha256:254412cc6c4053acafea4025a24ddbde4573648aa5f88d1d9d770135f3280d36'}
   - {seq: 2, role: markers, filename: assets/KR3ec016_002-jc.markers.yaml, hash: 'sha256:302cf83a68479fa3f43e1d73e7380be71747d2d3b69783439ad2d296f4dc715d'}
   - {seq: 3, role: markers, filename: assets/KR3ec016_003-jc.markers.yaml, hash: 'sha256:913e4b07191b43967e3ba4b483e51e50872649160cd9133c5c6027242e607229'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ec016_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 168
   label: 序
@@ -1379,4 +1379,4 @@ table_of_contents:
   label: 蔬菜部
   type: section
   level: 2
-hash: sha256:8c812edd26178e1c28c13a303269d17e5712eb7eaab58e32fd62deea3d3de262
+hash: sha256:bce811c3ed86a9fa9b36d1f1c542657712af528a5294b89a195581ffb2c025ef
